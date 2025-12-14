@@ -39,7 +39,7 @@ import torch.nn.functional as F
 class IndexTTS2:
     def __init__(
             self, cfg_path="checkpoints/config.yaml", model_dir="checkpoints", use_fp16=False, device=None,
-            use_cuda_kernel=None,use_deepspeed=False, use_accel=False, use_torch_compile=False, offline_mode=True
+            use_cuda_kernel=None,use_deepspeed=False, use_accel=False, use_torch_compile=False, offline_mode=False
     ):
         """
         Args:
